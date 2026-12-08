@@ -11,6 +11,10 @@ tools:
     label: EXCALIDRAW
   - icon: pencil
     label: FIGMA
+links:
+  - icon: pencil
+    text: Live Figma Demo
+    url: "https://www.figma.com/proto/u9XTqMtejXNSJX8XbPNakS/Epic-UX-Feature-Addition?node-id=4-155&p=f&t=iGsgmlMShZagivM1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A155"
 seo_title: Visit Notes for MyChart - Unofficial UX Concept
 seo_description: An unofficial UX concept for MyChart, not affiliated with Epic, that helps patients record symptoms and questions before a visit.
 published: true
