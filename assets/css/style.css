@@ -489,6 +489,14 @@ ul {
     flex: 1 1 260px;
     min-width: 0;
 }
+/* A full phone screen in a narrow column beside its text and closeup */
+.side-by-side.screen-detail {
+    align-items: center;
+}
+.side-by-side.screen-detail > .image-grid {
+    flex: 0 1 16rem;
+    margin: 0 auto;
+}
 .image-grid {
     display: flex;
     flex-wrap: wrap;
@@ -515,6 +523,10 @@ ul {
 }
 .image-grid img.no-round {
     border-radius: 0;
+}
+/* Small side-by-side detail shots */
+.image-grid.closeups > div {
+    flex: 0 1 20rem;
 }
 .caption {
     margin: 8px 0 0;
