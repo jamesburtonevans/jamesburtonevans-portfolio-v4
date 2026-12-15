@@ -1,0 +1,30 @@
+{%- assign seo = site.data.site.seo -%}
+{%- assign page_dir = page.url | replace: 'index.html', '' -%}
+{%- assign canonical = seo.url | append: site.baseurl | append: page_dir -%}
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | strip_html | normalize_whitespace | escape }}" />
+<link rel="canonical" href="{{ canonical }}" />
+{% if page.noindex %}<meta name="robots" content="noindex, nofollow" />
+{% endif -%}
+{% if page.theme_color %}<meta name="theme-color" content="{{ page.theme_color }}" />
+{% endif -%}
+
+<meta property="og:title" content="{{ page.title | escape }}" />
+<meta property="og:description" content="{{ page.description | strip_html | normalize_whitespace | escape }}" />
+<meta property="og:url" content="{{ canonical }}" />
+<meta property="og:type" content="website" />
+{% if page.image -%}
+<meta property="og:image" content="{{ page.image | prepend: site.baseurl | prepend: seo.url }}" />
+<meta name="twitter:card" content="summary_large_image" />
+{% else -%}
+<meta name="twitter:card" content="summary" />
+{% endif -%}
+<meta name="twitter:title" content="{{ page.title | escape }}" />
+<meta name="twitter:description" content="{{ page.description | strip_html | normalize_whitespace | escape }}" />
+
+{% if page.fonts %}<link href="{{ page.fonts }}" rel="stylesheet" />
+{% endif -%}
+<link rel="stylesheet" href="{{ page.stylesheet | relative_url }}" />

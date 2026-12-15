@@ -30,6 +30,22 @@ The "About" story lives in `about.md` (served at `/about/`), and the music place
 By default the page title is `Project title | Your Name`, the description is the `summary`, and the share image is the `cover`.
 Override with `seo_title`, `seo_description`, `seo_image` in the front matter.
 
+## Standalone pages (different look, same site)
+
+A page that should look completely different from the portfolio (e.g. `music/`) is just a folder with its own `index.md`, CSS and assets, using the `landing` layout. Nothing from the portfolio's layout, nav or stylesheet is applied.
+
+```yaml
+layout: landing
+stylesheet: /music/assets/css/style.css
+title: Page title
+description: Search and share description
+nav_name: Name shown in the top bar (links to the main site)
+noindex: true
+footer: Footer text
+```
+
+Everything below the front matter is the page, written in Markdown. The top bar links are generated from the page's `##` headings, so they always match its sections. It builds and serves with the rest of the site, so there is nothing extra to run.
+
 ## Running locally
 
 ```sh

@@ -81,8 +81,10 @@ ul {
     top: 0;
     z-index: 10;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+    gap: 8px 24px;
     padding: 16px 24px;
     background: color-mix(in srgb, var(--bg) 90%, transparent);
     backdrop-filter: blur(8px);
@@ -92,12 +94,14 @@ ul {
     font-family: "Archivo Narrow", "Inter", sans-serif;
     font-weight: 700;
     font-size: 1.25rem;
+    white-space: nowrap;
     color: var(--fg);
     text-decoration: none;
 }
 .nav-links {
     display: flex;
-    gap: 24px;
+    flex-wrap: wrap;
+    gap: 8px 24px;
     margin: 0;
 }
 .nav-links a {
