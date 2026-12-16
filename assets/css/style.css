@@ -148,7 +148,7 @@ ul {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 24px;
+    gap: 8px 14px;
     margin: 0;
 }
 .nav-links a {
