@@ -91,6 +91,9 @@ document.querySelectorAll(".project audio").forEach(function (audio) {
   toggle.type = "button";
   toggle.className = "player-toggle";
   toggle.setAttribute("aria-label", "Play");
+  var glyph = document.createElement("span");
+  glyph.className = "glyph";
+  toggle.append(glyph);
 
   var scrub = document.createElement("div");
   scrub.className = "player-scrub";

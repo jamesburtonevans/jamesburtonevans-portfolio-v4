@@ -14,7 +14,7 @@ footer: "© James Burton Evans"
 <div class="hero panel">
   <div class="video-embed">
     <a class="video-facade" href="https://www.youtube.com/watch?v=176PTYmGzTw" data-video="176PTYmGzTw" data-title="Composer Reel - James Burton Evans" aria-label="Play video: Composer Reel - James Burton Evans" style="background-image: url('{{ '/music/assets/images/thumbnail.png' | relative_url }}')">
-      <span class="video-play" aria-hidden="true"></span>
+      <span class="video-play" aria-hidden="true"><span class="glyph"></span></span>
     </a>
   </div>
   <div class="hero-title" markdown="1">
@@ -99,7 +99,7 @@ Charlotte Film Festival 2026
 
 </section>
 
-<section class="panel panel-olive panel-compact text-center" markdown="1">
+<section class="panel panel-steel panel-compact text-center" markdown="1">
 
 ## Contact
 
