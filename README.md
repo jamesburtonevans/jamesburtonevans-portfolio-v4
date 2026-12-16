@@ -11,6 +11,8 @@ Open `_data/site.yml`.
 The headshot is `assets/images/headshot_james-evans.png` and the resume is `assets/james-evans_resume.pdf` (set via `hero.headshot` and `hero.resume_file`). Drop a social-preview image at `assets/images/og-image.png` (1200x630).
 `name` is the short name shown in the nav and hero; `full_name` is used in page titles and search-engine data.
 
+The resume page (`/resume/`) is written from `_data/resume.yml`; the downloadable PDF is still `assets/james-evans_resume.pdf`, so update both when the resume changes. The browser's Print gives a clean black-on-white version of the page.
+
 The "About" story lives in `about.md` (served at `/about/`), and the music placeholder page in `music/index.html` (set to `noindex`).
 
 ## Adding a project

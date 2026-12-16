@@ -1,0 +1,100 @@
+# - Resume page content (/resume/). The downloadable PDF is hero.resume_file in site.yml.
+
+title: "UX Designer and Frontend Developer"
+summary: "New Media Graduate with hands-on experience in UX/UI implementation, interactive systems, and prototyping. Bridges design vision with technical execution for web and software applications."
+
+contact:
+  - icon: "envelope"
+    title: "Email"
+    label: "james@jamesburtonevans.com"
+    url: "mailto:james@jamesburtonevans.com"
+  - icon: "phone"
+    title: "Phone"
+    label: "(919) 207-7762"
+    url: "tel:+19192077762"
+  - icon: "linkedin"
+    title: "LinkedIn"
+    label: "linkedin.com/in/jamesburtonevans"
+    url: "https://linkedin.com/in/jamesburtonevans"
+  - icon: "globe"
+    title: "Website"
+    label: "jamesburtonevans.com"
+    url: "/"
+
+education:
+  - school: "University of North Carolina at Asheville"
+    location: "Asheville, NC"
+    degree: "Bachelor of Arts in New Media (Interactive Design)"
+    detail: "Graduated July 2026 | GPA 3.9+"
+
+projects:
+  - title: "Mixdown: Release Tracker"
+    tools: "React, TypeScript, Vite, CSS, Figma, Claude Code"
+    date: "Nov 2026"
+    url: "/projects/mixdown/"
+    points:
+      - "Designed and developed solo, in one week, a responsive single-page React application for independent musicians, from Excalidraw wireframe to production deployment on Netlify"
+      - "Set up the React, Vite, TypeScript, and ESLint project; modeled data with TypeScript types and built reusable components with state management, full CRUD, and localStorage persistence"
+      - "Used Claude Code to convert the working UI into an editable Figma design system of design tokens and components, then styled it and implemented the tokens in CSS without changing app logic"
+      - "Built accessible UI (a11y) with semantic HTML, labeled form controls, keyboard navigation, visible focus states, and status shown by text as well as color"
+  - title: "Ardour UX Revision - Interaction Design Case Study"
+    tools: "Penpot"
+    date: "Aug 2026"
+    url: "/projects/ardour-ux/"
+    points:
+      - "Identified four high-friction interactions in the open-source DAW Ardour: track creation, plugin insertion, region editing, and plugin pin connections"
+      - "Designed scoped alternatives in Penpot rather than a full redesign, including a lightweight workflow for quick one-off track creation"
+      - "Presented proposals on the Ardour community forum and discussed trade-offs with core developers and users"
+  - title: "Endel Boost - UX Feature Addition Project"
+    tools: "Figma, Affinity Designer"
+    date: "Jul 2025 - Aug 2025"
+    url: "/projects/endel-boost/"
+    points:
+      - "Designed the User Experience flow for the existing functional audio app Endel, designing a prototype for a robust fitness audio system with specific features and usability considerations"
+      - "Conducted 3 interviews with potential users to direct the vision and goals of the feature addition"
+      - "Demonstrated ability to design within existing brand design guidelines"
+
+experience:
+  - title: "Design Assistant"
+    org: "UNC Asheville New Media Department"
+    date: "Nov 2023 - May 2026"
+    points:
+      - "Managed design pipelines for 20+ departmental promotional assets, ensuring brand and technical compliance"
+      - "Executed production-ready design work translating abstract ideas into promotion-ready deliverables"
+      - "Optimized design workflows cutting turnaround time by ~30% without quality loss"
+  - title: "Course Ambassador"
+    org: "UNC Asheville Mass Communications Department"
+    date: "Apr 2025 - May 2026"
+    points:
+      - "Provided technical and creative assistance to video-production students"
+      - "Collaborated with professor to continually improve the course"
+  - title: "Video Editing Intern"
+    org: "Old Buncombe County Genealogical Society"
+    date: "Dec 2024 - Oct 2025"
+    points:
+      - "Edited and published 6+ educational genealogy videos for YouTube distribution"
+      - "Tracked viewership metrics to inform content strategy and planning"
+      - "Assisted in establishing the organization's YouTube channel from initial setup through ongoing content output"
+  - title: "Freelance"
+    org: "Independent Creative Services, Self-Employed"
+    date: "Feb 2022 - Present"
+    points:
+      - "Translated client requirements into functional digital products and design systems"
+      - "Designed numerous logos, marketing assets, and brand materials for independent clients"
+      - "Delivered projects on agreed timelines with revision cycles"
+
+skills:
+  - label: "Languages"
+    items: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Python"]
+  - label: "Frameworks & Libraries"
+    items: ["React", "Vite", "Tone.js"]
+  - label: "Frontend"
+    items: ["Responsive Design", "Web Accessibility (a11y)", "Semantic HTML", "Component-Based Architecture", "State Management", "Design Tokens", "Design Systems", "Single-Page Applications (SPA)"]
+  - label: "Tools"
+    items: ["Claude Code (AI-Assisted Development)", "Git", "GitHub", "Netlify", "ESLint", "VS Code", "Zed"]
+  - label: "UI/UX Design"
+    items: ["Figma", "Penpot", "Excalidraw", "Illustrator", "Photoshop", "Wireframing", "Prototyping", "User Interviews", "Usability"]
+  - label: "Audio & 3D"
+    items: ["Reaper", "Ardour", "Sound Design", "Synthesis", "Blender", "Unreal Engine 5"]
+  - label: "Methodologies"
+    items: ["Design Thinking", "User-Centered Design", "Iterative Design"]

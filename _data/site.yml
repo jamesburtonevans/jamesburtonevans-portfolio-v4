@@ -27,7 +27,9 @@ hero:
   headshot_alt: "Headshot of James Evans"
   description: "I design and build usable digital products, from interaction design through frontend implementation."
   resume_file: "/assets/james-evans_resume.pdf"
-  resume_text: "My Resume"
+  resume_page: "/resume/"
+  resume_text: "View resume"
+  resume_pdf_text: "PDF"
 
 # - Projects section heading
 projects_heading: "Projects"
@@ -43,6 +45,8 @@ about:
   other_work:
     - label: "Music Production / Scoring"
       url: "/music/"
+      icon: "music"
+      description: "Original scores and production for film, games, and video."
 # Icons: https://fontawesome.com/v4/icons/
   skills:
     - icon: "code"
@@ -68,10 +72,12 @@ contact:
   email: "james@jamesburtonevans.com"
   links:
     - icon: "linkedin"
+      title: "LinkedIn"
       label: "linkedin.com/in/jamesburtonevans"
       url: "https://linkedin.com/in/jamesburtonevans"
     - icon: "github"
-      label: "https://github.com/jamesburtonevans/"
+      title: "GitHub"
+      label: "github.com/jamesburtonevans"
       url: "https://github.com/jamesburtonevans/"
 
 # - Footer

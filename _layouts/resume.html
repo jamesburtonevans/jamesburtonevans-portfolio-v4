@@ -1,0 +1,86 @@
+---
+layout: default
+---
+{%- assign r = site.data.resume -%}
+{%- assign s = site.data.site -%}
+<article id="resume">
+  <a class="back-link" href="{{ '/' | relative_url }}"><i class="fa fa-long-arrow-left"></i> Home</a>
+  <h1>{{ page.title }}</h1>
+  <p class="project-summary">{{ s.full_name }}, {{ r.title }}</p>
+  <div class="resume-actions">
+    <a class="resume-download" href="{{ s.hero.resume_file | relative_url }}" download><i class="fa fa-download"></i>Download PDF</a>
+  </div>
+  <p class="resume-summary">{{ r.summary }}</p>
+
+  <ul class="contact-links">
+    {% for c in r.contact %}
+    <li>
+      <a class="contact-link" href="{{ c.url | relative_url }}"{% unless c.url contains 'mailto:' or c.url contains 'tel:' or c.url == '/' %} target="_blank" rel="noopener"{% endunless %}>
+        <span class="contact-icon"><i class="fa fa-{{ c.icon }}"></i></span>
+        <span class="contact-text"><small>{{ c.title }}</small><strong>{{ c.label }}</strong></span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <section class="resume-section">
+    <h2>Education</h2>
+    {% for e in r.education %}
+    <div class="resume-entry">
+      <h3>{{ e.school }}</h3>
+      <p class="entry-sub">{{ e.location }}</p>
+      <p>{{ e.degree }}</p>
+      <p class="entry-sub">{{ e.detail }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume-section">
+    <h2>Technical Projects</h2>
+    {% for p in r.projects %}
+    <div class="resume-entry">
+      <div class="entry-head">
+        <h3>{{ p.title }}</h3>
+        <span class="entry-date">{{ p.date }}</span>
+      </div>
+      <p class="entry-sub">{{ p.tools }}</p>
+      <ul class="entry-points">
+        {% for point in p.points %}<li>{{ point }}</li>{% endfor %}
+      </ul>
+      {% if p.url %}<a class="entry-link" href="{{ p.url | relative_url }}">View case study <i class="fa fa-arrow-right"></i></a>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume-section">
+    <h2>Professional Experience</h2>
+    {% for x in r.experience %}
+    <div class="resume-entry">
+      <div class="entry-head">
+        <h3>{{ x.title }}</h3>
+        <span class="entry-date">{{ x.date }}</span>
+      </div>
+      <p class="entry-sub">{{ x.org }}</p>
+      <ul class="entry-points">
+        {% for point in x.points %}<li>{{ point }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="resume-section">
+    <h2>Skills</h2>
+    {% for g in r.skills %}
+    <div class="skill-group">
+      <h3>{{ g.label }}</h3>
+      <ul class="skills">
+        {% for item in g.items %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <div class="resume-actions">
+    <a class="resume-download" href="{{ s.hero.resume_file | relative_url }}" download><i class="fa fa-download"></i>Download PDF</a>
+  </div>
+</article>

@@ -371,7 +371,7 @@ main {
     pointer-events: none;
 }
 .nav-bar::after {
-    box-shadow: inset 0 calc(var(--ring-width) * -1) 0 var(--ring-color);
+    box-shadow: inset 0 calc(var(--ring-width) * -1) 0 var(--nav-divider);
 }
 .portrait::after,
 .video-embed::after {

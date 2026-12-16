@@ -19,8 +19,13 @@ layout: default
     </div>
   </div>
   {% if s.hero.resume_file.size > 0 %}
-  <div id="resume-button">
+  <div id="resume-button" class="resume-actions">
+    {% if s.hero.resume_page.size > 0 %}
+    <a class="resume-download" href="{{ s.hero.resume_page | relative_url }}">{{ s.hero.resume_text | default: 'View resume' }}</a>
+    <a class="resume-download" href="{{ s.hero.resume_file | relative_url }}" download aria-label="Download resume as PDF"><i class="fa fa-download"></i>{{ s.hero.resume_pdf_text | default: 'PDF' }}</a>
+    {% else %}
     <a class="resume-download" href="{{ s.hero.resume_file | relative_url }}" download>{{ s.hero.resume_text | default: 'Download my resume' }}</a>
+    {% endif %}
   </div>
   {% endif %}
 </div>
@@ -56,7 +61,7 @@ layout: default
   <div id="text-container">
     <h1>{{ s.about.heading }}</h1>
     {{ s.about.text | markdownify }}
-    {% if s.about.story_link_text.size > 0 %}<p><a href="{{ '/about/' | relative_url }}">{{ s.about.story_link_text }}</a></p>{% endif %}
+    {% if s.about.story_link_text.size > 0 %}<p><a class="story-link" href="{{ '/about/' | relative_url }}">{{ s.about.story_link_text }}</a></p>{% endif %}
   </div>
   {% if s.about.skills.size > 0 %}
   <div id="skills-container">
@@ -69,8 +74,19 @@ layout: default
   {% if s.about.other_work.size > 0 %}
   <div id="other-work">
     <h2>{{ s.about.other_work_heading }}</h2>
-    <ul>
-      {% for w in s.about.other_work %}<li><a href="{{ w.url | relative_url }}">{{ w.label }}</a></li>{% endfor %}
+    <ul class="work-links">
+      {% for w in s.about.other_work %}
+      <li>
+        <a class="work-link" href="{{ w.url | relative_url }}">
+          <span class="work-icon"><i class="fa fa-{{ w.icon | default: 'external-link' }}"></i></span>
+          <span class="work-text">
+            <strong>{{ w.label }}</strong>
+            {% if w.description.size > 0 %}<span>{{ w.description }}</span>{% endif %}
+          </span>
+          <i class="fa fa-arrow-right work-arrow"></i>
+        </a>
+      </li>
+      {% endfor %}
     </ul>
   </div>
   {% endif %}
@@ -81,12 +97,22 @@ layout: default
 <!-- Contact -->
 <div id="contact" class="section">
   <h1>{{ s.contact.heading }}</h1>
-  <ul>
+  <ul class="contact-links">
     {% if s.contact.email.size > 0 %}
-    <li><i class="fa fa-envelope"></i><a href="mailto:{{ s.contact.email }}">{{ s.contact.email }}</a></li>
+    <li>
+      <a class="contact-link" href="mailto:{{ s.contact.email }}">
+        <span class="contact-icon"><i class="fa fa-envelope"></i></span>
+        <span class="contact-text"><small>Email</small><strong>{{ s.contact.email }}</strong></span>
+      </a>
+    </li>
     {% endif %}
     {% for l in s.contact.links %}
-    <li><i class="fa fa-{{ l.icon }}"></i><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a></li>
+    <li>
+      <a class="contact-link" href="{{ l.url }}" target="_blank" rel="noopener">
+        <span class="contact-icon"><i class="fa fa-{{ l.icon }}"></i></span>
+        <span class="contact-text"><small>{{ l.title | default: l.icon }}</small><strong>{{ l.label }}</strong></span>
+      </a>
+    </li>
     {% endfor %}
   </ul>
 </div>

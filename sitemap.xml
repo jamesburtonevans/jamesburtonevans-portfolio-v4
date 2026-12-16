@@ -5,6 +5,7 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{ site.data.site.seo.url }}{{ site.baseurl }}/</loc></url>
   <url><loc>{{ site.data.site.seo.url }}{{ site.baseurl }}/about/</loc></url>
+  <url><loc>{{ site.data.site.seo.url }}{{ site.baseurl }}/resume/</loc></url>
 {%- for p in site.projects %}
   <url><loc>{{ site.data.site.seo.url }}{{ site.baseurl }}{{ p.url | replace: 'index.html', '' }}</loc></url>
 {%- endfor %}
